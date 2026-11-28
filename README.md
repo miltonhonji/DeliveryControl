@@ -34,12 +34,14 @@ The project uses Object-Oriented Programming (OOP) concepts, separating responsi
 
 ### Main entities
 
-| Entities    | Responsability                    |
-|-------------| ----------------------------------|
-| BaseEntity  | Base class for entities           |
-| WorkDay     | Represents a workday              |
-| Route       | Represents a completed route      |
-| Expense     | Represents a work-related expense |
+| Entities    		| Responsability                    |
+|-------------------| ----------------------------------|
+| BaseEntity  		| Base class for entities           |
+| WorkDay     		| Represents a workday              |
+| Route       		| Represents a completed route      |
+| Departure Point   | Represents a departure point		|
+| Company     		| Represents a comany				|
+| Expense     		| Represents a work-related expense |
 
 ### Relationships
 
@@ -181,7 +183,7 @@ Development hours are Currently being recorded in a personal schedule. The accum
 | Start date          | October 19, 2026    |
 | Development hours   | To be calculated    |
 | Status              | In development      |
-| Last Update         | November 24, 2026   |
+| Last Update         | November 28, 2026   |
 
 ### Total Development Time
 
@@ -197,7 +199,7 @@ Development hours are Currently being recorded in a personal schedule. The accum
 | Development                 |     To be calculated|
 | Database                    |     To be calculated|
 | Documentation               |     To be calculated|
-| Total         		      |     	   15h 30min|
+| Total         		      |     	   16h 30min|
 
 
 # BR Português

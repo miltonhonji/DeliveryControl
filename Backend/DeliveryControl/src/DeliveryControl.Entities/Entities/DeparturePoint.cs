@@ -15,9 +15,14 @@ namespace DeliveryControl.Entities.Entities
 
         [ForeignKey("Address")]
         [Column(Order = 1)]
-        public int AddressId { get; set; }
-        
+        public int AddressId { get; set; }   
+
+        [ForeignKey("Company")]
+        [Column(Order = 1)]
+        public int CompanyId { get; set; }     
         [JsonIgnore]
         public virtual Address? Address { get; set;}
+        [JsonIgnore]
+        public virtual Company? Company { get; set;}
     }
 }

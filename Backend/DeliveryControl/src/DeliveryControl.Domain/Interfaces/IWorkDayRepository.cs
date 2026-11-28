@@ -5,6 +5,6 @@ namespace DeliveryControl.Domain.Interfaces
 {
     public interface IWorkDayRepository : IBaseRepository<WorkDay>
     {
-        Task<IEnumerable<WorkDay>> GetByInitialDateAndFinalDateAsync(DateTime startDate, DateTime endDate);
+        Task<IEnumerable<WorkDay>> GetByDateRangeAsync(DateTime startDate, DateTime endDate);
     }
 }
