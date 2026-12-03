@@ -1,0 +1,15 @@
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\bin\Debug\net10.0\DeliveryControl.Infra.deps.json
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\bin\Debug\net10.0\DeliveryControl.Infra.runtimeconfig.json
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\bin\Debug\net10.0\DeliveryControl.Infra.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\bin\Debug\net10.0\DeliveryControl.Infra.pdb
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\DeliveryControl.Infra.csproj.AssemblyReference.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\DeliveryControl.Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\DeliveryControl.Infra.AssemblyInfoInputs.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\DeliveryControl.Infra.AssemblyInfo.cs
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\DeliveryControl.Infra.csproj.CoreCompileInputs.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\DeliveryControl.Infra.sourcelink.json
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\DeliveryControl.Infra.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\refint\DeliveryControl.Infra.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\DeliveryControl.Infra.pdb
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\DeliveryControl.Infra.genruntimeconfig.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Infra\obj\Debug\net10.0\ref\DeliveryControl.Infra.dll

@@ -1,0 +1,13 @@
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\bin\Debug\net10.0\DeliveryControl.Helpers.deps.json
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\bin\Debug\net10.0\DeliveryControl.Helpers.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\bin\Debug\net10.0\DeliveryControl.Helpers.pdb
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\DeliveryControl.Helpers.csproj.AssemblyReference.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\DeliveryControl.Helpers.GeneratedMSBuildEditorConfig.editorconfig
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\DeliveryControl.Helpers.AssemblyInfoInputs.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\DeliveryControl.Helpers.AssemblyInfo.cs
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\DeliveryControl.Helpers.csproj.CoreCompileInputs.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\DeliveryControl.Helpers.sourcelink.json
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\DeliveryControl.Helpers.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\refint\DeliveryControl.Helpers.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\DeliveryControl.Helpers.pdb
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Helpers\obj\Debug\net10.0\ref\DeliveryControl.Helpers.dll

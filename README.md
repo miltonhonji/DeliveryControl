@@ -183,11 +183,11 @@ Development hours are Currently being recorded in a personal schedule. The accum
 | Start date          | October 19, 2026    |
 | Development hours   | To be calculated    |
 | Status              | In development      |
-| Last Update         | November 28, 2026   |
+| Last Update         | December 02, 2026   |
 
 ### Total Development Time
 
-# 15h 30min
+# 15h 45min
 
 *Total time invested in the development of Delivery Control.*
 
@@ -196,10 +196,10 @@ Development hours are Currently being recorded in a personal schedule. The accum
 | **Activy**                  | **Hours**           |
 |-----------------------------|---------------------|
 | Modeling and Archicture     |     To be calculated|
-| Development                 |     To be calculated|
+| Development                 |     		15h45min|
 | Database                    |     To be calculated|
 | Documentation               |     To be calculated|
-| Total         		      |     	   16h 30min|
+| Total         		      |     	   15h 45min|
 
 
 # BR Português

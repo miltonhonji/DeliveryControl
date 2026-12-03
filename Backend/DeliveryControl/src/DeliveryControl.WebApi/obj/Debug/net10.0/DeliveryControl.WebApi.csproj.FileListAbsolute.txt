@@ -168,3 +168,6 @@ D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.WebApi\bin\Debug\
 D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.WebApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.WebApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.WebApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.WebApi\bin\Debug\net10.0\System.Formats.Asn1.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.WebApi\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.WebApi\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll

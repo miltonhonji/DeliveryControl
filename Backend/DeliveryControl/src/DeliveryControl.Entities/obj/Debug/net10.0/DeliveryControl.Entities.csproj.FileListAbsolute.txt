@@ -1,0 +1,15 @@
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\bin\Debug\net10.0\DeliveryControl.Entities.deps.json
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\bin\Debug\net10.0\DeliveryControl.Entities.runtimeconfig.json
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\bin\Debug\net10.0\DeliveryControl.Entities.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\bin\Debug\net10.0\DeliveryControl.Entities.pdb
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\DeliveryControl.Entities.csproj.AssemblyReference.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\DeliveryControl.Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\DeliveryControl.Entities.AssemblyInfoInputs.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\DeliveryControl.Entities.AssemblyInfo.cs
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\DeliveryControl.Entities.csproj.CoreCompileInputs.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\DeliveryControl.Entities.sourcelink.json
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\DeliveryControl.Entities.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\refint\DeliveryControl.Entities.dll
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\DeliveryControl.Entities.pdb
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\DeliveryControl.Entities.genruntimeconfig.cache
+D:\DeliveryControl\Backend\DeliveryControl\src\DeliveryControl.Entities\obj\Debug\net10.0\ref\DeliveryControl.Entities.dll

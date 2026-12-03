@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DeliveryControl.Infra")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c26aea771ea6060a6d6c43ef82612f3116302a3a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec8428ef019a32cddeaea709c5da6060baf25f20")]
 [assembly: System.Reflection.AssemblyProductAttribute("DeliveryControl.Infra")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DeliveryControl.Infra")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
