@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DeliveryControl.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec8428ef019a32cddeaea709c5da6060baf25f20")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81924e6068002b395811bc6f82553cea3c69de02")]
 [assembly: System.Reflection.AssemblyProductAttribute("DeliveryControl.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DeliveryControl.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

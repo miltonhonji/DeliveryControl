@@ -48,6 +48,9 @@ The project uses Object-Oriented Programming (OOP) concepts, separating responsi
     - A WorkDay can have multiple Routes.
     - A WorkDay can have multiple Expenses.
     - A Route belongs to a WorkDay.
+	- A Route can have multiple Deliveries.
+	- A Route references a DeparturePoint.
+	- A DeparturePoint references an Address.
    
 ## 4. Business rules
 
@@ -57,7 +60,7 @@ Represents the delivery driver's workday.
 
 ### Attributes:
 
-    - Id
+    - Id (int)
     - Date
     - InitialMileage
     - FinalMileage
@@ -75,9 +78,9 @@ Represents a route completed during a workday.
 	
 ### Attributes:
 	
-	- Id
-	- WorkDayId
-	- DeparturePointId
+	- Id (int)
+	- WorkDayId (int)
+	- DeparturePointId (int)
 	- EstimatedDuration
 	- RouteAmount
 	- DiscountAmount
@@ -97,9 +100,9 @@ A route is associated with a workday and a departure point. It can contain multi
 Represents the departure location of a route, such as a distribution center or agency.
 
 ### Attributes:
-	- Id 
+	- Id (int)
 	- Name
-	- AddressId
+	- AddressId (int)
 
 ## Address
 
@@ -145,6 +148,8 @@ The system aims to provide indicators for monitoring delivery activies:
 	- Total expenses.
 	- Total mileage traveled.
 	- Net financial result.
+	
+Calculations will be centralized in their respective business logic services to avoid duplicated responsibilities.
 	
 ## 7. Technologies
 
@@ -196,10 +201,10 @@ Development hours are Currently being recorded in a personal schedule. The accum
 | **Activy**                  | **Hours**           |
 |-----------------------------|---------------------|
 | Modeling and Archicture     |     To be calculated|
-| Development                 |     		15h45min|
+| Development                 |     		12h45min|
 | Database                    |     To be calculated|
-| Documentation               |     To be calculated|
-| Total         		      |     	   15h 45min|
+| Documentation               |     		03h00min|
+| Total         		      |     	    17h15min|
 
 
 # BR Português
@@ -238,48 +243,53 @@ O projeto utiliza coneceitos de Programação Orientada a Objetos (POO), separan
 
 ### Entidades principais
 
-| Entidade    | Responsabilidade                                             |
-|-------------| -------------------------------------------------------------|
-| BaseEntity  | Classe base das entidades                                    |
-| WorkDay     | Representa um dia de trabalho                                |
-| Route       | Representa uma rota realizada duraten o dia de trabalho      |
-| Expense     | Representa uma despesa relacionada do trabalho               |
+| Entidade    	   | Responsabilidade                                             |
+|-------------	   | -------------------------------------------------------------|
+| BaseEntity  	   | Classe base das entidades                                    |
+| WorkDay     	   | Representa um dia de trabalho                                |
+| Route       	   | Representa uma rota realizada duraten o dia de trabalho      |
+| Departure Point  | Representa um ponto de partida para a rota					  |
+| Company     	   | Representa uma empresa de entrega para ser usado na rota	  |
+| Expense     	   | Representa uma despesa relacionada do trabalho               |
 
 ### Relacionamentos
 
-    - A WorkDay can have multiple Routes.
-    - A WorkDay can have multiple Expenses.
-    - A Route belongs to a WorkDay.
+    - Um WorkDay (Dia de Trabalho) pode ter várias rotas.
+    - Um WorkDay (Dia de Trabalho) pode possuir várias Expenses (Gastos).
+    - Uma Route (Rota) pertence a um WorkDay (Dia de Trabalho).
+	- Uma Route (Rota) pode possuir várias Deliveries.
+	- Uma Route (Rota) referencia um DeparturePoint.
+	- Um DeparturePoint referencia um Address.
    
-## 4. Business rules
+## 4. Regra de Negócio
 
-## WorkDay
+## WorkDay (Dia de Trabalho)
 
-Represents the delivery driver's workday.   
+Representa uma rota realizada durante o dia de trabalho.   
 
-### Attributes:
+### Atributos:
 
-    - Id
+    - Id (int)
     - Date
     - InitialMileage
     - FinalMileage
     - TotalMileage
    
-   ** Total mileage calculation: **
+   ** Cálculo da quilometragem total: **
    
    $\text{TotalMileage} = \text{FinalMileage} - \text{InitialMileage}$
    
-   TotalMileage is a derived value calculated using the initial and final mileage.
+   O TotalMiliage (Total de Quilometragem) é um valor derivado, calculado a partir da quilometragem inicial e final.
    
 ## Route
 
-Represents a route completed during a workday.
+Representa uma rota realizada durante um dia de trabalho.
 	
-### Attributes:
+### Atributos:
 	
-	- Id
-	- WorkDayId
-	- DeparturePointId
+	- Id (int)
+	- WorkDayId (int)
+	- DeparturePointId (int)
 	- EstimatedDuration
 	- RouteAmount
 	- DiscountAmount
@@ -288,27 +298,27 @@ Represents a route completed during a workday.
 	- SucessfulDeliveries
 	- UnsuccessfulDeliveries
 	
-   ** Total amount calculation: **   
+   ** Cálculo do montante total: **   
    
    $\text{TotalAmount} = \text{RouteAmount} + \text{CompensationAmount} - \text{DiscountAmount}$
 
-A route is associated with a workday and a departure point. It can contain multiple individual deliveries.
+Uma rota está associada a um dia de trabalho e a um ponto de partida. Ela pode possuir várias entregas individuais.
 
 ## DeparturePoint
 
-Represents the departure location of a route, such as a distribution center or agency.
+Representa o local de partida de uma rota, como um centro de distribuição ou uma agência.
 
-### Attributes:
-	- Id 
+### Atributos:
+	- Id (int)
 	- Name
-	- AddressId
+	- AddressId (int)
 
 ## Address
 
-Represents an address that can be reused by other domain entities.
+Representa um endereço que pode ser reutilizado por outras entidades de domínio
 
-### Attributes:
-	- Id
+### Atributos:
+	- Id (int)
 	- Street
 	- Number
 	- Neighborhood
